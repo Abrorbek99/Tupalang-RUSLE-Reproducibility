@@ -1,0 +1,22 @@
+{
+  "title": "Tupalang River Basin Soil Erosion Survey Priorities (2001–2024): Analysis Code",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Lolaev, Abror"
+    }
+  ],
+  "description": "Code-only release of seven Python/PyQGIS scripts and the pinned dependency file used for analysis of soil erosion survey priorities in the Tupalang River Basin, Uzbekistan (2001–2024). Required model inputs, original QGIS project, geospatial data and reference outputs are excluded. This is not a self-contained reproducibility dataset.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "RUSLE",
+    "soil erosion",
+    "GIS",
+    "Tupalang River Basin",
+    "Uzbekistan",
+    "reproducibility",
+    "Python",
+    "QGIS"
+  ]
+}

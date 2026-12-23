@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software if used."
+title: "Tupalang River Basin Soil Erosion Survey Priorities (2001–2024): Analysis Code"
+authors:
+  - family-names: Lolaev
+    given-names: Abror
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+type: software
